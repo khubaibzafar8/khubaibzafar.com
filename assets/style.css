@@ -60,3 +60,14 @@ section.soft{background:linear-gradient(135deg,var(--tint),#fff 75%)}
 .theme-scholarships{--accent:#4055a5;--accent2:#d8a83f;--tint:#eef0fb;--deep:#1c2859;--glow:#c9d0ff}
 .theme-scholarships .hero{background:radial-gradient(circle at 90% 8%,#d7b9f1 0,transparent 28%),linear-gradient(125deg,#1c2859,#4055a5 62%,#12815b)}
 @media(max-width:900px){.navlinks{border-top:3px solid var(--accent)}}
+
+[id]{scroll-margin-top:88px}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:clamp(16px,3vw,28px);margin-top:24px}
+.photo-grid:not(:has(figure)),.photo-gallery:not(:has(figure)){display:none}
+.hero-grid:not(:has(.hero-mark,.profile-photos figure)){grid-template-columns:1fr}
+.photo-grid figure{margin:0}
+.photo-grid img{display:block;width:100%;aspect-ratio:4 / 3;object-fit:cover;border-radius:16px;background:var(--tint)}
+.photo-grid figcaption{margin-top:8px;font-size:.9rem}
+.profile-photos{width:min(100%,360px);margin-top:0;justify-self:end}
+.profile-photos img{aspect-ratio:4 / 5}
+@media(max-width:900px){.profile-photos{justify-self:start}}
